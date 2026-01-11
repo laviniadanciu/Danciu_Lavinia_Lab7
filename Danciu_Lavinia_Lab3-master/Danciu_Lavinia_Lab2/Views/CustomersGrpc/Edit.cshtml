@@ -1,0 +1,24 @@
+﻿@model GrpcCustomersService.Customer
+
+<h1>Edit</h1>
+
+<form asp-action="Edit" method="post">
+    <input type="hidden" asp-for="CustomerId" />
+
+    <div>
+        <label asp-for="Name"></label>
+        <input asp-for="Name" />
+    </div>
+
+    <div>
+        <label asp-for="Adress"></label>
+        <input asp-for="Adress" />
+    </div>
+
+    <div>
+        <label asp-for="Birthdate"></label>
+        <input asp-for="Birthdate" type="date" />
+    </div>
+
+    <button type="submit">Save</button>
+</form>

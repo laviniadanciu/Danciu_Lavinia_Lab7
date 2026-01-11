@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="Danciu_Lavinia_Lab2/Danciu_Lavinia_Lab2.csproj" />
+  <Project Path="GrpcCustomersService/GrpcCustomersService.csproj" Id="ff7bbd57-f621-44dc-b861-8ee6bf39256a" />
+</Solution>
